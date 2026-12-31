@@ -11,8 +11,8 @@ enableRobotsTXT = true
   linkedin = "https://linkedin.com/in/sileshi-hirpa"
   tableau = "https://public.tableau.com/app/profile/sileshi.hirpa1285/vizzes"
   email = "hirpast@gmail.com"
-  # Place an updated, phone-free resume in static/ and set its name here to show the Resume button.
-  resume = ""
+  # Public resume in static/. Leave empty to hide the Resume button.
+  resume = "Sileshi_Hirpa_Resume.pdf"
 
 [[menus.main]]
   name = "Projects"
