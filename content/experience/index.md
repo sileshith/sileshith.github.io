@@ -4,10 +4,10 @@ description: Research and teaching experience of Sileshi Hirpa.
 ---
 ## Undergraduate Researcher, Graph Neural Networks
 
-Arizona State University, May 2026 to present
+Arizona State University, May 2026 to December 2026
 
-- Evaluate the stability of signed and directed graph neural networks with PyTorch Geometric Signed Directed, comparing results across repeated runs and model configurations.
-- Run reproducible training and evaluation jobs on ASU's Sol supercomputer under faculty supervision.
+- Evaluated the stability of signed and directed graph neural networks with PyTorch Geometric Signed Directed, comparing results across repeated runs and model configurations.
+- Ran reproducible training and evaluation jobs on ASU's Sol supercomputer under faculty supervision.
 
 ## High School Paraprofessional
 
