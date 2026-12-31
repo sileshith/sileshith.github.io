@@ -1,31 +1,30 @@
 ---
-title: "Experience"
-layout: "single"
-url: "/experience/"
-summary: "Experience of Sileshi Hirpa"
+title: Experience
+description: Research and teaching experience of Sileshi Hirpa.
 ---
+## Undergraduate Researcher, Graph Neural Networks
 
-## Undergraduate Researcher, GNN Robustness and Stability Analysis
-**Arizona State University** · May 2026 – Present
+Arizona State University, May 2026 to present
 
-- Conduct faculty-supervised research on the robustness and algorithmic stability of signed and directed Graph Neural Networks under node and edge perturbations, applying Banach and Nadler fixed point theory and contraction stability analysis to large-scale complex networked systems
-- Design and execute PyTorch Geometric experiments on ASU's Sol supercomputer through SLURM-managed Linux workflows to evaluate convergence behavior and perturbation sensitivity
-- Build reproducible experimentation pipelines for benchmarking graph model stability under controlled structural changes
+- Evaluate the stability of signed and directed graph neural networks with PyTorch Geometric Signed Directed, comparing results across repeated runs and model configurations.
+- Run reproducible training and evaluation jobs on ASU's Sol supercomputer under faculty supervision.
 
----
+## High School Paraprofessional
+
+Oakland charter school, California, August 2022 to June 2023
+
+- Supported classroom instruction, working with students individually and in small groups.
 
 ## Mathematics Instructor
-**Samara University, Ethiopia** · 2008 – 2014
 
-- Served as founding faculty during Samara University's establishment, contributing to curriculum development and ad hoc transition committees to build institutional infrastructure from the ground up
-- Taught Linear Algebra, Calculus, and Functional Analysis; supervised undergraduate thesis research; and served on university curriculum committees
-- Elected President of the Samara University Teachers Association, representing faculty interests across department, college, and University Senate tiers
-- Selected to represent university educators at a three-week international academic seminar at Northeast Normal University, Changchun, China (August 2011); invited to a national university educators' conference with Ethiopian Prime Minister Meles Zenawi for policy sessions on higher-education strategy
+Samara University, Ethiopia, May 2008 to January 2014
 
----
+- Taught Advanced Calculus, Linear Algebra and Introduction to Real Analysis.
+- Designed assessments, tracked performance data to adjust instruction, and supervised senior research projects.
+- Served as President of the university Teachers Association from March 2010 to January 2014.
 
-## High School Mathematics Educator
-**2006 – 2008**
+## High School Mathematics Teacher
 
-- Taught Algebra I & II and AP Calculus (AB and BC)
-- Mentored students in mathematics competitions and extracurricular activities
+Ethiopia, 2006 to 2008
+
+- Taught Algebra, Pre-Calculus and Calculus.

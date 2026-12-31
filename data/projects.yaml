@@ -1,0 +1,48 @@
+featured:
+  - title: CreditRisk Atlas
+    chart: atlas
+    question: How do population choice and model information change what a credit risk analysis can claim?
+    method: Compared ten models on 211,405 later loans, then ran a registered experiment on selective labels, where repayment is known only for approved loans.
+    result: The interpretable scorecard reached a ROC-AUC of 0.6249; gradient boosting on the same features reached 0.6358, a modest gain.
+    limit: The scorecard under-predicted risk (12.04% predicted, 14.70% observed). Accepted, resolved loans only.
+    tools: Python, scikit-learn, Tableau
+    links:
+      - {text: Read the case study, url: /projects/creditrisk-atlas/}
+      - {text: Open the dashboards, url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview"}
+      - {text: View the code, url: "https://github.com/sileshith/creditrisk-atlas-experiments"}
+  - title: Fraud Control Experiment
+    chart: fraud
+    question: Can extra payment verification reduce fraud losses without driving away legitimate customers?
+    method: Designed a customer-randomized A/B test with revenue and checkout safeguards, then checked its statistics by simulation.
+    result: Across 3,000 sequential simulations, the test signaled an effect in 4.80% of no-effect runs and 83.50% of runs with a modeled 20% loss reduction.
+    limit: All data is synthetic. This tests the method, not real fraud savings.
+    tools: Python, A/B testing, CUPED, sequential testing
+    links:
+      - {text: View the code, url: "https://github.com/sileshith/fraud-control-experiment"}
+  - title: California Grid Analytics
+    chart: grid
+    question: Can a new day-ahead demand model beat the grid operators' own forecasts?
+    method: Audited federal demand data and compared a frozen model with operator forecasts on 265 matched delivery days.
+    result: Overall model error was 1.471 times the operators' error, so the evidence supports keeping the operators' forecasts.
+    limit: The model had lower error for two of five authorities, but demand definitions and hour alignment need checking first.
+    tools: Python, Airflow, PostgreSQL, Tableau
+    links:
+      - {text: View the code, url: "https://github.com/sileshith/california_grid_analysis"}
+  - title: Chicago Taxi Operations
+    chart: taxi
+    question: Where and when do taxi pickups concentrate, and how well do simple baselines predict them?
+    method: Extended a four-person capstone, independently, from a sample to 9,793,810 reported trips from January 2024 through June 2025.
+    result: One community area accounts for about 21.2% of pickups. An area, weekday and hour average had a 27.4% weighted error on the test period.
+    limit: Descriptive only. 275,650 trips have no known pickup area.
+    tools: Python, DuckDB, Parquet
+    links:
+      - {text: View the code, url: "https://github.com/sileshith/chicago-taxi-operations-extension"}
+more:
+  - {title: FraudScope, url: "https://github.com/sileshith/fraudscope", text: "Fraud investigation workbench comparing graph models with simpler baselines. No graph model won on overall cost. Synthetic data."}
+  - {title: San Francisco Incident Forecasting, url: "https://github.com/sileshith/sf-incident-forecasting", text: "Monthly forecasts tested over six periods: 5.78% average error, against 14.14% for a seasonal baseline."}
+  - {title: SFO Passenger Traffic, url: "https://github.com/sileshith/sfo-fellows", text: "Three-view Tableau dashboard of monthly traffic, terminal mix and a forecast tested on held-out 2025 data."}
+  - {title: GridGuard AI, url: "https://github.com/sileshith/gridguard-ai", text: "PySpark workflow that ranks modeled power grid outages for limited engineering review. Synthetic benchmark."}
+  - {title: Customer Churn Prediction, url: "https://github.com/sileshith/customer-churn-prediction", text: "Contacting the 20% of customers ranked most at risk would reach 50.8% of those who left (190 of 374)."}
+  - {title: Superstore Executive Reporting, url: "https://github.com/sileshith/automated-superstore-executive-reporting", text: "Excel and Power Query reporting on 9,994 sales lines, linking discounts above 20% with overall losses."}
+  - {title: Civic Operating Budget Analysis, url: "https://github.com/sileshith/civic-operating-budget-analysis", text: "Excel and SQL budget variance review with a five-year forecast. Synthetic data."}
+  - {title: SF Rec Park Permit Analytics, url: "https://github.com/sileshith/sf-rec-park-analytics", text: "SQLite and Streamlit reporting on permit turnaround and overdue queues. Synthetic permits, public facility data."}

@@ -1,0 +1,24 @@
+{{- if eq . "atlas" }}
+<div class="viz shot">{{ partial "img.html" (dict "src" "img/model_validation.png" "sizes" "(min-width: 860px) 510px, 92vw" "alt" "CreditRisk Atlas Model Validation dashboard, showing scorecard metrics, a ten-model benchmark and screening results." "lazy" true) }}</div>
+{{- else if eq . "fraud" }}
+<figure class="viz"><figcaption>How often the test signaled an effect (simulated)</figcaption>
+  <ul class="bars">
+    <li><span>No real effect</span><b>4.80%</b><i style="--v:4.8%"></i></li>
+    <li><span>Modeled 20% loss reduction</span><b>83.50%</b><i style="--v:83.5%"></i></li>
+  </ul></figure>
+{{- else if eq . "grid" }}
+<figure class="viz"><figcaption>Model error as a multiple of operator error (below 1 is better)</figcaption>
+  <ul class="bars tight parity">
+    <li><span>California ISO</span><b>0.688</b><i style="--v:21.5%"></i></li>
+    <li><span>Los Angeles (LDWP)</span><b>0.798</b><i style="--v:24.94%"></i></li>
+    <li><span>Imperial Irrigation District</span><b>1.862</b><i style="--v:58.19%"></i></li>
+    <li><span>Turlock Irrigation District</span><b>2.141</b><i style="--v:66.91%"></i></li>
+    <li><span>Northern California (BANC)</span><b>3.145</b><i style="--v:98.28%"></i></li>
+  </ul><p class="note">Vertical line: equal error (1.0)</p></figure>
+{{- else if eq . "taxi" }}
+<figure class="viz"><figcaption>Share of 9,793,810 reported pickups</figcaption>
+  <ul class="bars">
+    <li><span>Community Area 8</span><b>21.2%</b><i style="--v:21.2%"></i></li>
+    <li><span>All other and unknown areas</span><b>78.8%</b><i style="--v:78.8%"></i></li>
+  </ul></figure>
+{{- end }}

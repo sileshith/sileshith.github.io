@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="hero wrap">
+  <h1>{{ site.Title }}</h1>
+  <p class="role">{{ site.Params.role }}</p>
+  <div class="lead">{{ .Content }}</div>
+  <ul class="actions">
+    <li><a class="btn primary" href="#projects">See projects</a></li>
+    {{- with site.Params.resume }}<li><a class="btn" href="{{ . | relURL }}">Resume (PDF)</a></li>{{ end }}
+    <li><a class="btn" href="{{ site.Params.linkedin }}">LinkedIn</a></li>
+    <li><a class="btn" href="{{ site.Params.github }}">GitHub</a></li>
+  </ul>
+</section>
+{{ partial "projects.html" . }}
+{{ end }}

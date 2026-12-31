@@ -1,0 +1,28 @@
+<section class="wrap" id="projects" aria-labelledby="featured-h">
+  <h2 id="featured-h">Featured projects</h2>
+  <div class="cards">
+    {{- range hugo.Data.projects.featured }}
+    <article class="card">
+      {{ partial "chart.html" .chart }}
+      <h3>{{ .title }}</h3>
+      <p class="q">{{ .question }}</p>
+      <dl>
+        <dt>Method</dt><dd>{{ .method }}</dd>
+        <dt>Result</dt><dd>{{ .result }}</dd>
+        <dt>Limit</dt><dd>{{ .limit }}</dd>
+      </dl>
+      <p class="tools"><span class="vh">Tools: </span>{{ .tools }}</p>
+      {{- $t := .title }}
+      <ul class="links">{{ range .links }}<li><a href="{{ .url }}">{{ .text }}<span class="vh">: {{ $t }}</span></a></li>{{ end }}</ul>
+    </article>
+    {{- end }}
+  </div>
+</section>
+<section class="wrap" aria-labelledby="more-h">
+  <h2 id="more-h">More work</h2>
+  <ul class="more">
+    {{- range hugo.Data.projects.more }}
+    <li><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .text }}</p></li>
+    {{- end }}
+  </ul>
+</section>
