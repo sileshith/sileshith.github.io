@@ -17,7 +17,7 @@ ul{padding:0;margin:0;list-style:none}
 .skip:focus{top:.5rem}
 .top{border-bottom:1px solid var(--line)}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 1.5rem;padding-block:.4rem}
-.bar ul{display:flex;gap:.25rem 1.25rem}
+.bar ul{display:flex;flex-wrap:wrap;gap:0 1.25rem}
 .bar a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none;color:var(--ink)}
 .bar a:hover,.bar nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
 .brand{font-weight:700}
@@ -54,7 +54,7 @@ dt{font-weight:700}dd{margin:0}
 .links a{font-weight:600}
 .more{display:grid;gap:1.2rem 2rem;margin-top:1rem}
 @media (min-width:44rem){.more{grid-template-columns:1fr 1fr}}
-.more li{border-top:1px solid var(--line);padding-top:.8rem}
+.more>li{border-top:1px solid var(--line);padding-top:.8rem}
 .more h3 a{display:inline-block;padding:.15rem 0}
 .more p{margin:.25rem 0 0}
 .prose{padding-block:2.5rem}

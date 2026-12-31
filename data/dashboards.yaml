@@ -1,0 +1,38 @@
+- group: Tableau Public
+  items:
+    - title: CreditRisk Atlas
+      url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview"
+      text: "Three linked views of LendingClub loan data: archive coverage, portfolio risk and model validation. Accepted loans only."
+      links:
+        - {text: Read the case study, url: /projects/creditrisk-atlas/}
+        - {text: View the code, url: "https://github.com/sileshith/creditrisk-atlas-experiments"}
+    - title: SFO Passenger Traffic
+      url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/sfo-fellows/ExecutiveOverview"
+      text: "Monthly airline-reported traffic, recovery against 2019, terminal mix and forecast testing."
+      links:
+        - {text: View the code, url: "https://github.com/sileshith/sfo-fellows"}
+    - title: California Grid Stress Monitoring
+      url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CaliforniaGridStressMonitoringDashboard/ExecutiveOverview"
+      text: "Electricity demand across five California grid operators, with 75 hours flagged for review. The stress index is my own, not an official reliability measure."
+      links:
+        - {text: View the code, url: "https://github.com/sileshith/california_grid_analysis"}
+    - title: San Francisco Crime Analysis
+      url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/San_Francisco_Crime_Analysis_2018_2025/SFCrime-DataStory2018-2025"
+      text: "Trends, timing and neighborhood patterns in police incident reports, 2018 to 2025. Reports do not capture all crime."
+- group: Streamlit and web apps
+  items:
+    - title: San Francisco Incident Forecasting
+      url: "https://sf-incident-forecasting.streamlit.app/"
+      text: "Streamlit app for filtering 942,427 incident reports by year, neighborhood and category, with a tested forecast."
+      links:
+        - {text: View the code, url: "https://github.com/sileshith/sf-incident-forecasting"}
+    - title: SF Rec Park Permit Analytics
+      url: "https://sf-rec-park-analytics.streamlit.app/"
+      text: "Streamlit app on permit turnaround and overdue queues. Synthetic permits, public facility data."
+      links:
+        - {text: View the code, url: "https://github.com/sileshith/sf-rec-park-analytics"}
+    - title: GridGuard AI
+      url: "https://gridguard-ai.pages.dev/"
+      text: "Web dashboard showing which modeled power grid outages to review first when time is limited. Synthetic benchmark."
+      links:
+        - {text: View the code, url: "https://github.com/sileshith/gridguard-ai"}

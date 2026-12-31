@@ -21,8 +21,8 @@
 <section class="wrap" aria-labelledby="more-h">
   <h2 id="more-h">More work</h2>
   <ul class="more">
-    {{- range hugo.Data.projects.more }}
-    <li><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .text }}</p></li>
+    {{- range $m := hugo.Data.projects.more }}
+    <li><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .text }}</p>{{ with .live }}<ul class="links"><li><a href="{{ . }}">Open the dashboard<span class="vh">: {{ $m.title }}</span></a></li></ul>{{ end }}</li>
     {{- end }}
   </ul>
 </section>

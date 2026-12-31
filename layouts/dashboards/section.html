@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="wrap page-head"><h1>{{ .Title }}</h1><div class="lead">{{ .Content }}</div></div>
+{{- range hugo.Data.dashboards }}
+{{- $id := .group | anchorize }}
+<section class="wrap" aria-labelledby="{{ $id }}">
+  <h2 id="{{ $id }}">{{ .group }}</h2>
+  <ul class="more">
+    {{- range .items }}
+    {{- $t := .title }}
+    <li><h3>{{ .title }}</h3><p>{{ .text }}</p>
+      <ul class="links"><li><a href="{{ .url }}">Open the dashboard<span class="vh">: {{ $t }}</span></a></li>
+        {{- range .links }}<li><a href="{{ .url }}">{{ .text }}<span class="vh">: {{ $t }}</span></a></li>{{ end }}</ul></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{ end }}
