@@ -32,6 +32,13 @@
       text: "Based on police incident reports, which do not capture all crime."
 - group: Streamlit
   items:
+    - title: "Customer Churn Dashboard"
+      subtitle: "Which telecom customers are most likely to leave, and who should a retention team call first?"
+      url: "https://sileshi-churn-dashboard.streamlit.app/"
+      platform: Streamlit
+      text: "Plan a call list and test what-if changes on 1,409 holdout customers. IBM public sample data."
+      links:
+        - {text: View the code, url: "https://github.com/sileshith/customer-churn-prediction"}
     - title: "San Francisco Reported-Incident Intelligence"
       subtitle: "A reproducible view of recorded SFPD incidents from 2018–2025, with transparent model backtesting and an uncertainty-aware six-month outlook."
       url: "https://sf-incident-forecasting.streamlit.app/"
