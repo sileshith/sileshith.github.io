@@ -8,7 +8,7 @@ featured:
     tools: Python, scikit-learn, Tableau
     links:
       - {text: Read the case study, url: /projects/creditrisk-atlas/}
-      - {text: Open the dashboards, url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview"}
+      - {text: Open in Tableau, url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview"}
       - {text: View the code, url: "https://github.com/sileshith/creditrisk-atlas-experiments"}
   - title: Fraud Control Experiment
     chart: fraud
@@ -27,7 +27,7 @@ featured:
     limit: The model had lower error for two of five authorities, but demand definitions and hour alignment need checking first.
     tools: Python, Airflow, PostgreSQL, Tableau
     links:
-      - {text: Open the dashboard, url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CaliforniaGridStressMonitoringDashboard/ExecutiveOverview"}
+      - {text: Open in Tableau, url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CaliforniaGridStressMonitoringDashboard/ExecutiveOverview"}
       - {text: View the code, url: "https://github.com/sileshith/california_grid_analysis"}
   - title: Chicago Taxi Operations
     chart: taxi
