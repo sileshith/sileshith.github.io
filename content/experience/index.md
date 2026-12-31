@@ -11,20 +11,21 @@ Arizona State University, May 2026 to December 2026
 
 ## High School Paraprofessional
 
-Oakland charter school, California, August 2022 to June 2023
+Oakland charter school, California, August 2022 to March 2023
 
 - Supported classroom instruction, working with students individually and in small groups.
 
 ## Mathematics Instructor
 
-Samara University, Ethiopia, May 2008 to January 2014
+Samara University, Ethiopia, May 2007 to January 2014
 
+- Completed an M.S. in Mathematical Analysis on university-sponsored study leave from February 2008 to March 2010.
 - Taught Advanced Calculus, Linear Algebra and Introduction to Real Analysis.
 - Designed assessments, tracked performance data to adjust instruction, and supervised senior research projects.
 - Served as President of the university Teachers Association from March 2010 to January 2014.
 
 ## High School Mathematics Teacher
 
-Ethiopia, 2006 to 2008
+Ethiopia, September 2005 to May 2007
 
 - Taught Algebra, Pre-Calculus and Calculus.
