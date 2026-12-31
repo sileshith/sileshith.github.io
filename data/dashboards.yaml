@@ -1,47 +1,55 @@
 - group: Tableau
   items:
-    - title: CreditRisk Atlas
+    - title: "CreditRisk Atlas"
+      subtitle: "LendingClub Loan Data Analysis of Charge-Off Risk and Model Validation"
       url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ArchiveOverview"
+      open: "1 of 3: Archive Overview"
       platform: Tableau
-      text: "Three linked views of LendingClub loan data: archive coverage, portfolio risk and model validation. Accepted loans only."
+      text: "Three linked views. Accepted loans only, so results do not describe rejected applicants."
       links:
-        - {text: Portfolio Risk view, url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk"}
-        - {text: Model Validation view, url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation"}
+        - {text: "2 of 3: Portfolio Risk", url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/PortfolioRisk"}
+        - {text: "3 of 3: Model Validation", url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CreditRiskAtlas/ModelValidation"}
         - {text: Read the case study, url: /projects/creditrisk-atlas/}
         - {text: View the code, url: "https://github.com/sileshith/creditrisk-atlas-experiments"}
-    - title: SFO Passenger Traffic
+    - title: "SFO Airport Passenger Analysis"
+      subtitle: "Monthly Traffic Trends and Recovery vs 2019"
       url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/sfo-fellows/ExecutiveOverview"
       platform: Tableau
-      text: "Monthly airline-reported traffic, recovery against 2019, terminal mix and forecast testing."
+      text: "Airline-reported traffic, with terminal mix and forecast testing."
       links:
         - {text: View the code, url: "https://github.com/sileshith/sfo-fellows"}
-    - title: California Grid Stress Monitoring
+    - title: "California Grid Stress Monitoring"
+      subtitle: "EIA-930 Electricity Demand and Review Priority Analysis"
       url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/CaliforniaGridStressMonitoringDashboard/ExecutiveOverview"
       platform: Tableau
-      text: "Electricity demand across five California grid operators, with 75 hours flagged for review. The stress index is my own, not an official reliability measure."
+      text: "Covers five California grid operators and flags 75 hours for review. The stress index is my own, not an official reliability measure."
       links:
         - {text: View the code, url: "https://github.com/sileshith/california_grid_analysis"}
-    - title: San Francisco Crime Analysis
+    - title: "San Francisco Crime Analysis"
+      subtitle: "Incident Trends and Neighborhood Patterns, 2018 to 2025"
       url: "https://public.tableau.com/app/profile/sileshi.hirpa1285/viz/San_Francisco_Crime_Analysis_2018_2025/SFCrime-DataStory2018-2025"
       platform: Tableau
-      text: "Trends, timing and neighborhood patterns in police incident reports, 2018 to 2025. Reports do not capture all crime."
+      text: "Based on police incident reports, which do not capture all crime."
 - group: Streamlit
   items:
-    - title: San Francisco Incident Forecasting
+    - title: "San Francisco Reported-Incident Intelligence"
+      subtitle: "A reproducible view of recorded SFPD incidents from 2018–2025, with transparent model backtesting and an uncertainty-aware six-month outlook."
       url: "https://sf-incident-forecasting.streamlit.app/"
       platform: Streamlit
-      text: "Filter 942,427 incident reports by year, neighborhood and category, and see a tested forecast."
+      text: "Filter 942,427 incident reports by year, neighborhood and category."
       links:
         - {text: View the code, url: "https://github.com/sileshith/sf-incident-forecasting"}
-    - title: SF Rec Park Permit Analytics
+    - title: "SF Rec Park Permits & Reservations"
+      subtitle: "Explore modeled service delivery, review queues, and permit demand."
       url: "https://sf-rec-park-analytics.streamlit.app/"
       platform: Streamlit
-      text: "Permit turnaround and overdue queues. Synthetic permits, public facility data."
+      text: "Uses synthetic permits with public facility data."
       links:
         - {text: View the code, url: "https://github.com/sileshith/sf-rec-park-analytics"}
 - group: Other web dashboard
   items:
-    - title: GridGuard AI
+    - title: "GridGuard AI"
+      subtitle: "Contingency screening"
       url: "https://gridguard-ai.pages.dev/"
       platform: Web
       text: "Shows which modeled power grid outages to review first when time is limited. Synthetic benchmark."

@@ -7,8 +7,8 @@
   <ul class="more">
     {{- range .items }}
     {{- $t := .title }}
-    <li><h3>{{ .title }}</h3><p class="tag"><span class="vh">Platform: </span>{{ .platform }}</p><p>{{ .text }}</p>
-      <ul class="links"><li><a href="{{ .url }}">{{ if eq .platform "Web" }}Open the web dashboard{{ else }}Open in {{ .platform }}{{ end }}<span class="vh">: {{ $t }}</span></a></li>
+    <li><h3>{{ .title }}</h3><p class="sub">{{ .subtitle }}</p><p class="tag"><span class="vh">Platform: </span>{{ .platform }}</p><p>{{ .text }}</p>
+      <ul class="links"><li><a href="{{ .url }}">{{ if .open }}{{ .open }}{{ else if eq .platform "Web" }}Open the web dashboard{{ else }}Open in {{ .platform }}{{ end }}<span class="vh">: {{ $t }}</span></a></li>
         {{- range .links }}<li><a href="{{ .url }}">{{ .text }}<span class="vh">: {{ $t }}</span></a></li>{{ end }}</ul></li>
     {{- end }}
   </ul>

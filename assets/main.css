@@ -57,6 +57,7 @@ dt{font-weight:700}dd{margin:0}
 .more>li{border-top:1px solid var(--line);padding-top:.8rem}
 .more h3 a{display:inline-block;padding:.15rem 0}
 .more p{margin:.25rem 0 0}
+.more .sub{color:var(--soft);font-weight:600;line-height:1.4}
 .more .tag{display:inline-block;margin:.4rem 0 .15rem;padding:.05rem .6rem;border:1px solid var(--edge);border-radius:99px;font-size:.9rem;font-weight:600}
 .prose{padding-block:2.5rem}
 .prose>*{max-width:44rem}
